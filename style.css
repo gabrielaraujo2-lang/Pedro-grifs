@@ -1,0 +1,61 @@
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 5px;
+  background-color: #2C2C2C;
+  padding: 5px;
+}
+
+.container > div {
+  background-color: #479ad1;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.container > div.header {
+  grid-area: header;
+  text-align: center;
+}
+
+.container > div.menu {
+  grid-area: menu;
+}
+
+.container > div.content {
+  grid-area: content;
+}
+
+.container > div.footer {
+  grid-area: footer;
+  text-align: center;
+  font-size: 14px;
+  color: white;
+}
+
+
+.titulo {
+  text-align: center;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 10px;
+}
+
+
+.produto {
+  background-color: #3c8fc0;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  color: white;
+}
+
+.produto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
